@@ -12,11 +12,12 @@ owner: RicardoNaranjo
 email: ricardnr796@gmail.com
 github_username: RicardoNaranjo
 address:
-  - Miskolc
+  - Miskolc:
+  Hungary
   - line:
   # Feel free to add more lines here 
 telephone: 30 493 0429
-copyright:RicardoNaranjo
+copyright: RicardoNaranjo
 
 # API settings
 google_api_key:
