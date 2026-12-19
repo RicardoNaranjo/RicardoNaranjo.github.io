@@ -2,8 +2,7 @@
 title: Application Support & Reporting Specialist | Building Data Analytics Projects | Miskolc, Hungary
 
 description: > # this means to ignore newlines until "baseurl:"
-
-I bring 15+ years of enterprise IT Service Desk and application support experience into data reporting and analytics. I already use Excel and Tableau to structure operational data, and I am actively completing hands-on SQL and Python coursework—documented through the mini-projects below.
+  I bring 15+ years of enterprise IT Service Desk and application support experience into data reporting and analytics. I already use Excel and Tableau to structure operational data, and I am actively completing hands-on SQL and Python coursework—documented through the mini-projects below.
 baseurl: "" # the subpath of your site, e.g. /blog/
 url: "" # the base hostname & protocol for your site
 
@@ -12,8 +11,8 @@ owner: RicardoNaranjo
 email: ricardnr796@gmail.com
 github_username: RicardoNaranjo
 address:
-  line1: Miskolc
-  line2: Hungary
+  - line: Miskolc
+  - line: Hungary
   - line:
   # Feel free to add more lines here 
 telephone: 30 493 0429
