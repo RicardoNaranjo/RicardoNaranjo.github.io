@@ -1,25 +1,22 @@
 # Site settings
-title:
-email:
+title: Application Support & Reporting Specialist | Building Data Analytics Projects | Miskolc, Hungary
+
 description: > # this means to ignore newlines until "baseurl:"
-  Write an awesome description for your new site here. You can edit this
-  line in _config.yml. It will appear in your document head meta (for
-  Google search results) and in your feed.xml site description.
+
+I bring 15+ years of enterprise IT Service Desk and application support experience into data reporting and analytics. I already use Excel and Tableau to structure operational data, and I am actively completing hands-on SQL and Python coursework—documented through the mini-projects below.
 baseurl: "" # the subpath of your site, e.g. /blog/
 url: "" # the base hostname & protocol for your site
 
 # User setting
-owner:
-email:
-facebook_username:
-twitter_username:
-github_username:
+owner: RicardoNaranjo
+email: ricardnr796@gmail.com
+github_username: RicardoNaranjo
 address:
-  - line:
+  - Miskolc
   - line:
   # Feel free to add more lines here 
-telephone:
-copyright:
+telephone: 30 493 0429
+copyright:RicardoNaranjo
 
 # API settings
 google_api_key:
